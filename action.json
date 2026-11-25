@@ -19,8 +19,10 @@
     ],
     "host": ">=0.1.0 <2.0.0",
     "platforms": [
-      "windows",
-      "macos"
+      "windows x64",
+      "windows arm64",
+      "macos x64",
+      "macos arm64"
     ]
   },
   "display": {
@@ -158,5 +160,5 @@
     "group": "photoshop",
     "icon": "collect"
   },
-  "version": "1.4.0"
+  "version": "1.4.1"
 }

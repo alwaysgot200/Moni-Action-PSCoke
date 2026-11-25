@@ -3,7 +3,7 @@
 Moni 的第三方动作（类 PSCoke）：**在浏览器里拾取图片 → 下载 → 放入 Photoshop 当前文档**，
 按网格或整幅画布排布，保持智能对象，可继续缩放/替换素材。
 
-- 适用于：**Chrome / Edge**（Windows、macOS）；
+- 适用于：**Chrome / Edge**（Windows x64/ARM64、macOS Intel/Apple Silicon；Photoshop 22+ 仅提供 64 位版本）；
 - 触发方式：在网页上右键滑动呼出 Moni 轮盘 → 选择本动作 → 点选图片；
 - 图片会写进 Photoshop **当前文档的新图层**，不新建文档、不覆盖已有图层。
 
