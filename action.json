@@ -158,7 +158,8 @@
   "type": "script",
   "ui": {
     "group": "photoshop",
-    "icon": "collect"
+    "icon": "collect",
+    "icon_file": "icons/icon.png"
   },
-  "version": "1.4.1"
+  "version": "1.4.2"
 }
